@@ -17,7 +17,7 @@ CAT = {c['id']: c for c in CATS}
 APPS = APPS_DATA['apps']
 APP = {a['slug']: a for a in APPS}
 ASSET_V = '20261126a'          # bump when css/js change so browsers fetch fresh copies
-TODAY = '2026-11-26'
+TODAY = '2026-12-05'
 OG_DEFAULT = f'{SITE}/img/og-image.jpg'
 
 esc = lambda s: html.escape(str(s), quote=True)

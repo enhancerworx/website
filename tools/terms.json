@@ -17,7 +17,8 @@
     "merge",
     "rock",
     "wordmaze",
-    "touchpuzzle"
+    "touchpuzzle",
+    "bubblewordblast"
   ],
   "min_age": 13,
   "categories": {
@@ -137,6 +138,11 @@
       "Node.js is a trademark of the OpenJS Foundation."
     ],
     "wordmaze": [],
-    "touchpuzzle": []
+    "touchpuzzle": [],
+    "bubblewordblast": [],
+    "rasprep": [
+      "The RAS (Rajasthan Administrative Services) examination is conducted by the Rajasthan Public Service Commission (RPSC). Enhancerworx is not affiliated with, endorsed by or connected to RPSC or the Government of Rajasthan. For official notifications, syllabus and results, always refer to the RPSC's official website.",
+      "Questions in the App are written for practice. They are not official previous-year papers unless clearly marked as such, and they may not reflect the latest syllabus changes."
+    ]
   }
 }

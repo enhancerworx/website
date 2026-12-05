@@ -27,6 +27,8 @@
      "desc": "Study world history with lessons and quizzes."},
     {"slug": "const", "name": "Learn Indian Constitution", "cat": "humanities", "pkg": "com.enhancerworx.newindianconstitution",
      "desc": "Read and revise the Indian Constitution with quizzes."},
+    {"slug": "rasprep", "name": "Rajasthan RAS Preparation", "cat": "humanities", "pkg": "com.enhancerworx.rasprep",
+     "desc": "RAS exam preparation: Rajasthan history, geography, polity, art and culture, with notes and MCQs."},
     {"slug": "economics", "name": "Learn Economics: Notes & Quiz", "cat": "humanities", "pkg": "com.enhancerworx.learneconomics",
      "desc": "Economics notes with quizzes to test yourself."},
     {"slug": "english", "name": "English Grammar & Vocabulary", "cat": "humanities", "pkg": "com.enhancerworx.englishgrammar",
@@ -80,6 +82,8 @@
      "desc": "A word puzzle game set in colourful mazes: collect letters and spell words to win."},
     {"slug": "touchpuzzle", "name": "Touch Puzzle", "cat": "games", "pkg": "com.enhancerworx.touchpuzzle",
      "desc": "Connect the numbered dots in order to solve each puzzle. Simple to learn, fun to master."},
+    {"slug": "bubblewordblast", "name": "Bubble Word Blast: Word Puzzle", "cat": "games", "pkg": "com.enhancerworx.bubblewordblast",
+     "desc": "A bubble-shooter word puzzle: aim, pop letter bubbles and spell words to clear each level."},
     {"slug": "art", "name": "Art Grid: Learn to Sketch", "cat": "games", "pkg": "com.enhancerworx.artgrid",
      "desc": "Put a grid over a photo and sketch with accurate proportions.",
      "points": ["Import a photo or use the camera", "Set rows, columns, grid colour and line thickness", "Diagonal guides and number/letter labels", "Compare your sketch to the original with the camera"]}
