@@ -5,8 +5,8 @@
     {"id": "humanities", "title": "Humanities and languages", "blurb": "History, civics, economics and English for school and exam preparation."},
     {"id": "science", "title": "Science and maths", "blurb": "Biology, physics, chemistry and maths with quizzes and notes."},
     {"id": "tech", "title": "Programming and IT", "blurb": "Video lessons, labs, quizzes and certificates for developers and IT learners."},
-    {"id": "games", "title": "Games and creativity", "blurb": "Puzzle games and a sketching toolkit."},
-    {"id": "utility", "title": "Utility apps", "blurb": "Everyday tools for students and professionals: document scanning, file conversion and study planning."}
+    {"id": "games", "title": "Games", "blurb": "Word puzzles, physics puzzles and bubble shooters for players of all ages."},
+    {"id": "utility", "title": "Utility apps", "blurb": "Everyday tools for students, artists and professionals: document scanning, file conversion, study planning and a drawing grid."}
   ],
   "apps": [
     {"slug": "india", "name": "Learn India Map & Geography", "cat": "geography", "pkg": "com.enhancerworx.indiamap",
@@ -101,7 +101,7 @@
      "desc": "Connect the numbered dots in order to solve each puzzle. Simple to learn, fun to master."},
     {"slug": "bubblewordblast", "name": "Bubble Word Blast: Word Puzzle", "cat": "games", "pkg": "com.enhancerworx.bubblewordblast",
      "desc": "A bubble-shooter word puzzle: aim, pop letter bubbles and spell words to clear each level."},
-    {"slug": "art", "name": "Art Grid: Learn to Sketch", "cat": "games", "pkg": "com.enhancerworx.artgrid",
+    {"slug": "art", "name": "Art Grid: Learn to Sketch", "cat": "utility", "pkg": "com.enhancerworx.artgrid",
      "desc": "Put a grid over a photo and sketch with accurate proportions.",
      "points": ["Import a photo or use the camera", "Set rows, columns, grid colour and line thickness", "Diagonal guides and number/letter labels", "Compare your sketch to the original with the camera"]},
     {"slug": "scan2doc", "name": "Scan2Doc: Scanner & Converter", "cat": "utility", "pkg": "com.enhancerworx.scan2doc",

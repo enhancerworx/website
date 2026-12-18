@@ -9,9 +9,7 @@
   },
   "effective_date": "24 November 2026",
   "governing_law": "the laws of India",
-  "skip_category_clauses": [
-    "art"
-  ],
+  "skip_category_clauses": [],
   "all_ages": [
     "snake",
     "merge",
