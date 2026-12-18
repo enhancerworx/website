@@ -94,6 +94,36 @@
       "on_device": [
         "reference photos you import and the grids you create"
       ]
+    },
+    "scan2doc": {
+      "permissions": [
+        [
+          "Camera",
+          "To scan documents when you choose to take a photo. Images are processed on your device."
+        ],
+        [
+          "Photos and media / files",
+          "Only when you import an image or document, or save, export and share converted files that you choose."
+        ]
+      ],
+      "on_device": [
+        "scanned images and documents",
+        "converted PDF, Word, Excel, PowerPoint and text files",
+        "text recognised from your scans"
+      ]
+    },
+    "syllabuspro": {
+      "permissions": [
+        [
+          "Alarms and reminders",
+          "To show study reminders at the times you choose, including after your phone restarts."
+        ]
+      ],
+      "on_device": [
+        "your subjects, syllabus topics and study plans",
+        "completed topics and study progress",
+        "reminder times and notes"
+      ]
     }
   }
 }

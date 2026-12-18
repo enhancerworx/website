@@ -51,6 +51,11 @@
         "Scores, levels, coins, hints and other in-game items have no monetary value. They cannot be exchanged for money, transferred or sold, and they may be lost if you uninstall the App or clear its data.",
         "Please play fairly. Do not use cheats, automation, modified versions of the App or any method that manipulates scores, rewards or ads."
       ]
+    },
+    "utility": {
+      "content": [
+        "The App is a productivity tool. Results such as scanned images, converted files, extracted text, plans and reminders are provided as a convenience. Please check them before you rely on them, for example before submitting a document or planning around a deadline."
+      ]
     }
   },
   "apps": {
@@ -175,6 +180,15 @@
     "himachalprep": [
       "The Himachal Pradesh Administrative Services (HPAS) examination is conducted by the Himachal Pradesh Public Service Commission (HPPSC). Enhancerworx is not affiliated with, endorsed by or connected to HPPSC or the Government of Himachal Pradesh. For official notifications, syllabus and results, always refer to the HPPSC official website.",
       "Questions in the App are written for practice. They are not official previous-year papers unless clearly marked as such, and they may not reflect the latest syllabus changes."
+    ],
+    "scan2doc": [
+      "Only scan and convert documents that you own or have permission to copy. You are responsible for the documents you scan, convert and share, including any personal or confidential information in them.",
+      "Text recognition and file conversion may not be perfect, especially for handwriting, low-quality photos or complex layouts. Always review converted files before you use or share them.",
+      "Microsoft Word, Excel and PowerPoint are trademarks of the Microsoft group of companies. PDF is a format originally developed by Adobe. The App is not affiliated with or endorsed by Microsoft or Adobe."
+    ],
+    "syllabuspro": [
+      "Reminders depend on your device. Battery-saving settings, Do Not Disturb, turning notifications off or force-stopping the App can delay or block them. Enhancerworx is not responsible for missed study sessions, exams or deadlines.",
+      "Your plans, topics and progress are your own information. Keep a separate copy of anything important, such as exam dates."
     ]
   }
 }

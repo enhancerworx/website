@@ -5,7 +5,8 @@
     {"id": "humanities", "title": "Humanities and languages", "blurb": "History, civics, economics and English for school and exam preparation."},
     {"id": "science", "title": "Science and maths", "blurb": "Biology, physics, chemistry and maths with quizzes and notes."},
     {"id": "tech", "title": "Programming and IT", "blurb": "Video lessons, labs, quizzes and certificates for developers and IT learners."},
-    {"id": "games", "title": "Games and creativity", "blurb": "Puzzle games and a sketching toolkit."}
+    {"id": "games", "title": "Games and creativity", "blurb": "Puzzle games and a sketching toolkit."},
+    {"id": "utility", "title": "Utility apps", "blurb": "Everyday tools for students and professionals: document scanning, file conversion and study planning."}
   ],
   "apps": [
     {"slug": "india", "name": "Learn India Map & Geography", "cat": "geography", "pkg": "com.enhancerworx.indiamap",
@@ -102,6 +103,10 @@
      "desc": "A bubble-shooter word puzzle: aim, pop letter bubbles and spell words to clear each level."},
     {"slug": "art", "name": "Art Grid: Learn to Sketch", "cat": "games", "pkg": "com.enhancerworx.artgrid",
      "desc": "Put a grid over a photo and sketch with accurate proportions.",
-     "points": ["Import a photo or use the camera", "Set rows, columns, grid colour and line thickness", "Diagonal guides and number/letter labels", "Compare your sketch to the original with the camera"]}
+     "points": ["Import a photo or use the camera", "Set rows, columns, grid colour and line thickness", "Diagonal guides and number/letter labels", "Compare your sketch to the original with the camera"]},
+    {"slug": "scan2doc", "name": "Scan2Doc: Scanner & Converter", "cat": "utility", "pkg": "com.enhancerworx.scan2doc",
+     "desc": "Scan documents and notes with your camera, then convert and share them as PDF, Word, Excel, PowerPoint or text files."},
+    {"slug": "syllabuspro", "name": "Syllabus Pro: Study Planner", "cat": "utility", "pkg": "com.enhancerworx.syllabuspro",
+     "desc": "Plan your syllabus, track topics as you complete them, and get reminders so you never miss a study session."}
   ]
 }
